@@ -1,0 +1,197 @@
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif; /* Clean, modern font for body text */
+    background: linear-gradient(135deg, #fef5ff 0%, #f3e8ff 100%); /* Soft purple gradient background */
+    min-height: 100vh; /* Full viewport height */
+    display: flex; /* Flexbox for centering */
+    justify-content: center; /* Center horizontally */
+    align-items: center; /* Center vertically */
+    padding: 20px; /* Padding around edges */
+}
+
+.container {
+    max-width: 1000px; /* Maximum width of content */
+    width: 100%; /* Full width up to max */
+    display: grid; /* Grid layout for hero and form */
+    grid-template-columns: 1fr 1fr; /* Two equal columns */
+    gap: 40px; /* Space between columns */
+    background: white; /* White background for container */
+    border-radius: 30px; /* Rounded corners */
+    overflow: hidden; /* Clip content to rounded corners */
+    box-shadow: 0 20px 60px rgba(71, 24, 105, 0.15); /* Soft purple shadow */
+}
+
+/* Hero image section */
+.hero-section {
+    position: relative; /* For positioning child elements */
+    overflow: hidden; /* Clip image overflow */
+}
+
+.hero-image {
+    width: 100%; /* Full width of container */
+    height: 100%; /* Full height of container */
+    object-fit: cover; /* Cover area while maintaining aspect ratio */
+    object-position: center; /* Center the image */
+}
+
+/* Form container styling */
+.form-container {
+    padding: 60px 50px; /* Generous padding inside form area */
+    display: flex; /* Flexbox for vertical stacking */
+    flex-direction: column; /* Stack items vertically */
+    justify-content: center; /* Center content vertically */
+}
+
+/* Main heading with paw emojis */
+.main-heading {
+    font-family: 'Fredoka', sans-serif; /* Fun, playful font */
+    font-size: 3rem; /* Large heading size */
+    font-weight: 700; /* Bold weight */
+    color: #471869; /* Required purple color */
+    text-align: center; /* Center align text */
+    margin-bottom: 10px; /* Space below */
+    line-height: 1.2; /* Tight line height */
+}
+
+/* Offer subheading */
+.offer-heading {
+    font-family: 'Fredoka', sans-serif; /* Playful font */
+    font-size: 1.8rem; /* Medium heading size */
+    font-weight: 600; /* Semi-bold */
+    color: #471869; /* Purple color */
+    text-align: center; /* Center align */
+    margin-bottom: 25px; /* Space below */
+}
+
+/* Description paragraph */
+.description {
+    font-size: 1.1rem; /* Slightly larger than default */
+    line-height: 1.7; /* Comfortable line spacing */
+    color: #4a5568; /* Dark gray color */
+    text-align: center; /* Center align */
+    margin-bottom: 30px; /* Space below */
+}
+
+/* Benefits grid */
+.benefits {
+    display: grid; /* Grid layout */
+    grid-template-columns: repeat(3, 1fr); /* Three equal columns */
+    gap: 15px; /* Space between items */
+    margin-bottom: 35px; /* Space below */
+}
+
+/* Individual benefit item */
+.benefit-item {
+    display: flex; /* Flexbox for emoji and text */
+    flex-direction: column; /* Stack vertically */
+    align-items: center; /* Center horizontally */
+    text-align: center; /* Center text */
+    padding: 15px; /* Padding inside */
+    background: #fef5ff; /* Light purple background */
+    border-radius: 15px; /* Rounded corners */
+    font-size: 0.9rem; /* Smaller text */
+    font-weight: 500; /* Medium weight */
+    color: #471869; /* Purple text */
+}
+
+.emoji {
+    font-size: 2rem; /* Large emoji size */
+    margin-bottom: 8px; /* Space below emoji */
+}
+
+/* Subscription form */
+.subscription-form {
+    display: flex; /* Flexbox for input and button */
+    flex-direction: column; /* Stack vertically */
+    gap: 15px; /* Space between elements */
+    margin-bottom: 20px; /* Space below form */
+}
+
+/* Email input field */
+input[type="email"] {
+    width: 100%; /* Full width */
+    padding: 18px 20px; /* Comfortable padding */
+    font-size: 1rem; /* Standard text size */
+    font-family: 'Inter', sans-serif; /* Match body font */
+    border: 2px solid #e2d8f0; /* Light purple border */
+    border-radius: 12px; /* Rounded corners */
+    background: #fefefe; /* Almost white background */
+    transition: all 0.3s ease; /* Smooth transitions */
+}
+
+/* Input focus state */
+input[type="email"]:focus {
+    outline: none; /* Remove default outline */
+    border-color: #471869; /* Purple border on focus */
+    box-shadow: 0 0 0 4px rgba(71, 24, 105, 0.1); /* Purple glow */
+}
+
+/* Subscribe button */
+.subscribe-btn {
+    width: 100%; /* Full width */
+    padding: 18px 30px; /* Generous padding */
+    font-size: 1.2rem; /* Larger text */
+    font-weight: 600; /* Semi-bold */
+    font-family: 'Inter', sans-serif; /* Match body font */
+    color: white; /* White text */
+    background: #471869; /* Required purple background */
+    border: none; /* No border */
+    border-radius: 12px; /* Rounded corners */
+    cursor: pointer; /* Pointer cursor on hover */
+    transition: all 0.3s ease; /* Smooth transitions */
+    box-shadow: 0 4px 15px rgba(71, 24, 105, 0.3); /* Purple shadow */
+}
+
+/* Button hover effect */
+.subscribe-btn:hover {
+    background: #5a1f85; /* Lighter purple on hover */
+    transform: translateY(-2px); /* Lift up slightly */
+    box-shadow: 0 6px 20px rgba(71, 24, 105, 0.4); /* Stronger shadow */
+}
+
+/* Button active (click) effect */
+.subscribe-btn:active {
+    transform: translateY(0); /* Return to original position */
+}
+
+/* Disclaimer text */
+.disclaimer {
+    font-size: 0.85rem; /* Small text */
+    color: #718096; /* Medium gray */
+    text-align: center; /* Center align */
+    font-style: italic; /* Italic style */
+}
+
+/* Responsive design for tablets and smaller */
+@media (max-width: 768px) {
+    .container {
+        grid-template-columns: 1fr; /* Single column on small screens */
+        gap: 0; /* Remove gap */
+    }
+    
+    .hero-section {
+        height: 300px; /* Fixed height for hero image */
+    }
+    
+    .form-container {
+        padding: 40px 30px; /* Reduced padding */
+    }
+    
+    .benefits {
+        grid-template-columns: 1fr; /* Single column for benefits */
+    }
+    
+    .main-heading {
+        font-size: 2.5rem; /* Smaller heading */
+    }
+    
+    .offer-heading {
+        font-size: 1.5rem; /* Smaller subheading */
+    }
+}
